@@ -11,4 +11,4 @@
 	#拦截百度的https请求
 	www.baidu.com filter://https
 
-filter的更多功能可以查看[基本功能](基本功能)
+filter的更多功能可以查看[匹配方式](匹配方式)，[基本功能](基本功能)
