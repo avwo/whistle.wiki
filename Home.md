@@ -5,5 +5,5 @@
 4. [UI操作](UI操作)
 5. [功能扩展](功能扩展)
 6. [用户反馈](用户反馈)
-7. [如何更新whistle](如何更新whistle)
+7. [更新whistle](更新whistle)
 8. [whistle-v0.1.x](whistle-v0.1.x)
