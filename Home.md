@@ -6,5 +6,4 @@
 5. [功能扩展](功能扩展)
 6. [用户反馈](用户反馈)
 7. [如何更新whistle](如何更新whistle)
-8. [如何拦截https请求](如何拦截https请求)
-9. [whistle-v0.1.x](whistle-v0.1.x)
+8. [whistle-v0.1.x](whistle-v0.1.x)
