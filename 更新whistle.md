@@ -1,4 +1,9 @@
 # 如何更新whistle
+
+首先关闭whistle：
+
+	$ whistle stop
+
 更新和安装whistle的命令是一样的，执行命令：
 	
 	$ npm install -g whistle 
