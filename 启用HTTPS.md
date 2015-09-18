@@ -5,7 +5,8 @@
 1. 下载根证书
 2. 安装根证书
 
-	Windows: [http://program.most.gov.cn/cert/ca.htm](http://program.most.gov.cn/cert/ca.htm)
+	- Windows: [http://program.most.gov.cn/cert/ca.htm](http://program.most.gov.cn/cert/ca.htm)
+	- Mac：下载根证书后，双击根证书，选择 信任 > 使用此证书时 >总是信任
 
 
 ### 启动全局https拦截
