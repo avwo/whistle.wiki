@@ -11,5 +11,7 @@
 
 
 ### 启动全局https拦截
-
+![Https](https://raw.githubusercontent.com/avwo/whistleui/master/img/https.png)
 ### 禁用对部分https请求的拦截
+
+	/alibaba-inc/ filter://intercept
