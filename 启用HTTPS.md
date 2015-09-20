@@ -14,4 +14,5 @@
 ![Https](https://raw.githubusercontent.com/avwo/whistleui/master/img/https.png)
 ### 禁用对部分https请求的拦截
 
+	www.test.com filter://intercept
 	/alibaba-inc/ filter://intercept
