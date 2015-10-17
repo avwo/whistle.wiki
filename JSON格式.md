@@ -15,8 +15,13 @@
 	name2: value2
 	name3: value31 value32 value33
 	
-### 如果name和value都没有 `\` 及 `/`、`空格`，或者没有 `空格` 但包含 `|`，则可以采用下面这种inline写法
+### 如果name和value都没有 `\` 及 `/`、`空格`，或者没有 `空格` 但包含 `|` 或 `&`，则可以采用下面这种inline写法
 
 	pattern protocol://name1:values|name2:value2|name3|name4:|name5:value5|nameN:valueN
 	# 或
 	protocol://name1:values|name2:value2|name3|name4:|name5:value5|nameN:valueN pattern
+	
+	
+	pattern protocol://name1=values&name2=value2&name3&name4=&name5=value5&nameN=valueN
+	# 或
+	protocol://name1=values&name2=value2&name3&name4=&name5=value5&nameN=valueN pattern
