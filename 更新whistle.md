@@ -4,7 +4,7 @@
 
 	$ whistle stop
 
-执行命令更新whistle：
+执行命令更新whistle(v3.x.x及以上版本，可以安装后再重启)：
 	
 	$ npm install -g whistle 
 	
