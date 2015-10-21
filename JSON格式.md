@@ -27,7 +27,11 @@
 	# 或
 	protocol://name1=values&name2=value2&name3&name4=&name5=value5&nameN=valueN pattern
 	
-	#如果有特殊字符 `/`、`\` 又不想 `encodeURIComponent`，可以在前面加一个 `&`
+	#如果有特殊字符 `/`、`\` 又不想 `encodeURIComponent`，可以在前面加一个 `&`，或者用 `()`
 	pattern protocol://&name1=values&name2=value2&name3&name4=&name5=value5&nameN=valueN
 	# 或
 	protocol://&name1=values&name2=value2&name3&name4=&name5=value5&nameN=valueN pattern
+	# 也可以用括号括起来(v0.5.2+)
+	pattern protocol://(name1=values&name2=value2&name3&name4=&name5=value5&nameN=valueN)
+	# 或
+	protocol://(name1=values&name2=value2&name3&name4=&name5=value5&nameN=valueN) pattern
