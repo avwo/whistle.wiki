@@ -1,7 +1,3 @@
-首先关闭whistle(v3.x.x及以上版本，可以安装后再重启)：
-
-	$ whistle stop
-
 执行命令更新whistle：
 	
 	$ npm install -g whistle 
