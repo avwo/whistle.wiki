@@ -1,7 +1,5 @@
 ### 安装根证书RootCA
 
-版本变更点，请查看：[CHANGELOG](https://github.com/avwo/whistle/blob/master/CHANGELOG.md)
-
 1. 下载根证书
 2. 安装根证书
 
