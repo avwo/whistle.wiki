@@ -4,6 +4,19 @@
 	
 	$ npm install -g whistle 
 	
+or
+
+	$ npm update -g whistle
+	
+or
+
+	$ npm install -g whistle --registry=https://registry.npm.taobao.org
+	
+or
+
+	$ npm install -g whistle --registry=https://registry.npm.taobao.org
+	
+	
 *mac或linux用户，如果安装过程出现异常，可以使用 `sudo npm install -g whistle`安装*
 
 npm默认镜像是在国外，有时候安装速度很慢或者出现安装不了的情况，如果无法安装或者安装很慢，可以使用taobao的镜像安装：
