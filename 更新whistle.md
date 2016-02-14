@@ -1,4 +1,4 @@
-版本变更点，请查看：[CHANGELOG](https://github.com/avwo/whistle/blob/master/CHANGELOG.md)
+版本变更点，请查看：[CHANGELOG](https://github.com/avwo/whistle/blob/master/CHANGELOG.md#-)
 
 执行命令更新whistle：
 	
