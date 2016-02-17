@@ -25,7 +25,7 @@
 		#或
 		/keyword/ disable://intercept
 		
-2. 由于新版本Node对一些https的加密算法不再支持，导致一些拦截后的https请求会失败，对这类可以采用类似1的方式过滤掉，或者把本机的Node版本替换成 `0.12.x`
+2. 由于某些版本Node对一些https的加密算法支持，导致一些拦截后的https请求会失败，对这类可以采用类似1的方式过滤掉，或者试着把node版本更新到v5.6及以上版本
 
 	具体可以参考：[https://github.com/nodejs/node/issues/2244](https://github.com/nodejs/node/issues/2244)
 	
