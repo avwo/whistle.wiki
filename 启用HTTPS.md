@@ -1,3 +1,5 @@
+> 启用HTTPS拦截前，确保本地whistle版本在v0.9.0及以上版本，执行命令行 `w2 -V` 查看，低版本的whistle在处理https的POST请求可能失败
+
 ### 安装根证书RootCA
 
 1. 下载根证书
@@ -18,16 +20,17 @@
 	
 	
 ### 注意事项
+1. 启用HTTPS拦截前，确保本地whistle版本在v0.9.0及以上版本，执行命令行 `w2 -V` 查看，低版本的whistle在处理https的POST请求可能失败
 
-1. 对于需要客户端证书的https请求，whistle无法对这类请求进行拦截，可以设置过滤，对这些请求禁用拦截
+2. 对于需要客户端证书的https请求，whistle无法对这类请求进行拦截，可以设置过滤，对这些请求禁用拦截
 
 		/keyword/ filter://intercept
 		#或
 		/keyword/ disable://intercept
 		
-2. 由于某些版本Node对一些https的加密算法支持，导致一些拦截后的https请求会失败，对这类可以采用类似1的方式过滤掉，或者试着把node版本更新到v5.6及以上版本
+3. 由于某些版本Node对一些https的加密算法支持，导致一些拦截后的https请求会失败，对这类可以采用类似1的方式过滤掉，或者试着把node版本更新到v5.6及以上版本
 
 	具体可以参考：[https://github.com/nodejs/node/issues/2244](https://github.com/nodejs/node/issues/2244)
 	
-3. 如果还有其它问题，可以加群提问：462558941
+4. 如果还有其它问题，可以加群提问：462558941
 
