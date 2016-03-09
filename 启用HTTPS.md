@@ -24,9 +24,14 @@
 
 2. 对于需要客户端证书的https请求，whistle无法对这类请求进行拦截，可以设置过滤，对这些请求禁用拦截
 
-		/keyword/ filter://intercept
-		#或
-		/keyword/ disable://intercept
+		# 指定域名
+		www.baidu.com  disable://intercept
+		
+		# 通过正则
+		/baidu/ disable://intercept
+		
+		# 不支持通过路径的方式设置
+		
 		
 3. 由于某些版本Node对一些https的加密算法支持，导致一些拦截后的https请求会失败，对这类可以采用类似1的方式过滤掉，或者试着把node版本更新到v5.6及以上版本
 
