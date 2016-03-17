@@ -14,7 +14,7 @@ or
 	
 or
 
-	$ npm install -g whistle --registry=https://registry.npm.taobao.org
+	$ npm update -g whistle --registry=https://registry.npm.taobao.org
 	
 	
 *mac或linux用户，如果安装过程出现异常，可以使用 `sudo npm install -g whistle`安装*
