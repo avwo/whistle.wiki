@@ -8,4 +8,5 @@
 7. [更新whistle](更新whistle)
 8. [老版本手册(供参考)](老版本手册)
 9. [CHANGELOG](https://github.com/avwo/whistle/blob/master/CHANGELOG.md)
-10. [自定义插件](自定义插件)
+10. [快捷键](快捷键)
+11. [自定义插件](自定义插件)
