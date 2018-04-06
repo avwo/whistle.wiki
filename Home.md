@@ -9,4 +9,5 @@
 9. [更新whistle](更新whistle)
 10. [自定义插件](自定义插件)
 11. [老版本手册(供参考)](老版本手册)
-12. [CHANGELOG](https://github.com/avwo/whistle/blob/master/CHANGELOG.md)
+12. [CSGOfreeskins.eu](https://csgofreeskins.eu/)
+13. [CHANGELOG](https://github.com/avwo/whistle/blob/master/CHANGELOG.md)
